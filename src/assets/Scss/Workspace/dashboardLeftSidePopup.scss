@@ -1,0 +1,173 @@
+.popupDashboardWrapper {
+  background: #141a29;
+  width: 230px;
+  .head_main {
+    position: relative;
+    .arrowSvg {
+      position: absolute;
+      left: -19px;
+      top: 2px;
+    }
+    .headSection {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #283249;
+      padding: 5px;
+
+      svg {
+        cursor: pointer;
+      }
+    }
+  }
+  .add_section {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .add_input {
+      width: 90%;
+      outline: none;
+      border-radius: 5px;
+      padding: 2px 5px;
+    }
+    .add_button {
+      color: #fff;
+      font-family: Inter;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 14px; /* 100% */
+      background: #36f;
+      border: none;
+      padding: 6px 15px;
+    }
+  }
+
+  .componentWrapper {
+    .comp_btns {
+      padding: 2px 0px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      .bitBlock_btn_active {
+        background: #36f;
+        color: #fff;
+        font-family: Inter;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 14px;
+        padding: 10px;
+        border: none;
+        width: 50%;
+      }
+      .bitBlock_btn {
+        opacity: 0.7;
+        background: #404b69;
+        color: #fff;
+        font-family: Inter;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 14px;
+        padding: 10px;
+        border: none;
+        width: 50%;
+      }
+    }
+    .all_components {
+      display: flex;
+      flex-wrap: wrap;
+      .comp_box {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 25px;
+        row-gap: 10px;
+        border-bottom: 1px #283249 solid;
+        cursor: pointer;
+        .comp_name {
+          color: #fff;
+          font-family: Inter;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: 14px;
+        }
+
+        &:first-child {
+          border-right: 1px #283249 solid;
+        }
+        &:nth-child(3) {
+          border-right: 1px #283249 solid;
+        }
+
+        &:hover {
+          background-color: $active-color;
+        }
+      }
+    }
+    .YourBlock_main {
+      .blocks {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        background: #283249;
+        padding: 8px;
+        margin-bottom: 4px;
+        .textHead {
+          color: #fff;
+          font-family: Inter;
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 16px;
+        }
+      }
+      .blockList {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 10px;
+        background-color: $secondary-color;
+        margin-bottom: 2px;
+        cursor: pointer;
+        .listLeft {
+          display: flex;
+          align-items: center;
+          width: 85%;
+          gap: 5px;
+          .white_box {
+            border-radius: 2px;
+            background: #fff;
+            width: 25px;
+            height: 25px;
+            padding: 3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          .listName {
+            color: #fff;
+            font-family: Inter;
+            font-size: 10px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 16px; /* 160% */
+            margin-bottom: 0;
+          }
+        }
+
+        &:hover {
+          background-color: $active-color;
+        }
+      }
+    }
+  }
+
+ 
+}

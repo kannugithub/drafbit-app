@@ -1,0 +1,219 @@
+.main-right {
+  background-color: $main-color;
+  height: 100vh;
+  .sec-inner {
+    // height: 300px;
+    overflow-y: scroll;
+    .scroll-sec {
+      @include accordion-setting;
+      margin-top: 5px;
+
+      .comp-1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+
+            @media ($breakpoint_xxl) {
+              font-size: 12px;
+            }
+          }
+
+          img {
+            @media ($breakpoint_xxl) {
+              width: 16px;
+            }
+          }
+        }
+      }
+
+      .comp-2 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-3 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-4 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-5 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-6 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-7 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-8 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-9 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+      .comp-10 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        .flex-p-img {
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          gap: 2px;
+          p {
+            color: #fff;
+            font-family: "Inter";
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+  }
+
+  .css-1dldku-control {
+    @media ($breakpoint_xxl) {
+      min-height: 30px;
+      width: 130px;
+      height: 34px;
+      font-size: 13px;
+    }
+    @media ($breckpoint_XXL) {
+      min-height: 30px;
+      width: 100px;
+      height: 34px;
+      font-size: 13px;
+    }
+  }
+}

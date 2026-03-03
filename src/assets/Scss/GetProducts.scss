@@ -1,0 +1,135 @@
+.all-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  .main-product {
+    background-color: $main-color;
+    padding: 15px;
+    border-radius: 10px;
+    width: 340.77px;
+    min-height: 280px;
+    cursor: pointer;
+
+    .delete-sec {
+      height: fit-content;
+      position: relative;
+      z-index: 99;
+      display: flex;
+      justify-content: flex-end;
+      svg {
+        color: $white-color;
+        background-color: $main-color;
+        padding: 2px;
+        font-size: 30px;
+        border-radius: 50px;
+        cursor: pointer;
+        &:hover {
+          background-color: #0000008c;
+        }
+      }
+    }
+
+    .inner_project {
+      position: relative;
+      top: -1rem;
+      overflow: hidden;
+      .head-sec {
+        display: flex;
+        justify-content: space-between;
+
+        .left-sec {
+          background-color: $white-color;
+          border-radius: 10px;
+          width: 86px;
+          height: 84px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          img {
+            width: 56px;
+            height: 56px;
+          }
+        }
+      }
+
+      .body-sec {
+        padding: 15px 0;
+        color: $white-color;
+        min-height: 106px;
+        h4 {
+          color: $white-color;
+        }
+
+        p {
+          margin-bottom: 0px;
+        }
+      }
+
+      .bottom-sec {
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+        align-items: center;
+        color: $white-color;
+        font-size: 14px;
+
+        svg {
+          font-size: 18px;
+        }
+        .left-sec {
+          background: $dash-bg-color;
+          border: 1px solid $border-color-dash;
+          border-radius: 3px;
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          padding: 3px 5px;
+        }
+
+        .mid-sec {
+          background: $dash-bg-color;
+          border: 1px solid $border-color-dash;
+          border-radius: 3px;
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          padding: 3px 5px;
+        }
+
+        .right-sec {
+          span {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+
+  .no-data-available {
+    color: $white-color;
+    text-align: center;
+    width: 100%;
+  }
+
+  .Add_conatiner {
+    background-color: #141a29;
+    padding: 15px;
+    border-radius: 10px;
+    width: 340.77px;
+    min-height: 280px;
+    cursor: pointer;
+    text-align: center;
+    color: $white-color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    h1 {
+      font-size: 26px;
+      line-height: 1.2em;
+      font-weight: 600;
+    }
+  }
+}

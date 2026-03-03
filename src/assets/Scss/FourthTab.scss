@@ -1,0 +1,12 @@
+.main-right {
+  background-color: $main-color;
+  height: 100vh;
+  .fourth-inner {
+    // height: 300px;
+    overflow-y: scroll;
+    .scroll-fourth {
+      @include accordion-setting;
+      margin-top: 5px;
+    }
+  }
+}

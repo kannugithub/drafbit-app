@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: poppins;
+}
+
+.eye_option_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+/* .css-1bcfi89-MuiTreeItem-content.Mui-selected:hover {
+  background: #36f !important;
+}
+
+.css-1bcfi89-MuiTreeItem-content:hover {
+  background: #36f !important;
+} */

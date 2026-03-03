@@ -1,0 +1,50 @@
+.delete_confirm_popup {
+  width: 320px;
+  height: 220px;
+  text-align: center;
+  background-color: $modal-bg-color;
+  color: $white;
+  overflow-y: hidden;
+  padding: 15px 0px;
+  border-radius: 10px;
+
+  .header_bar {
+    padding-top: 10px;
+  }
+
+  .body_sec {
+    padding: 15px 0;
+  }
+
+  .btn_sec {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    .del_btn {
+      button {
+        background-color: $red-bg;
+        width: 108px;
+        height: 36px;
+        border: none;
+        color: $white;
+        font-weight: 600;
+      }
+    }
+
+    .cancel_btn {
+      button {
+        background-color: $grey-color;
+        width: 108px;
+        height: 36px;
+        border: none;
+        color: $black-color;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .react-responsive-modal-closeButton {
+    display: none;
+  }
+}

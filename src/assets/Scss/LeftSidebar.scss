@@ -1,0 +1,177 @@
+.main-leftbar {
+  background-color: $main-color;
+
+  .inner {
+    .screen-sec {
+      .inner {
+        display: flex;
+        justify-content: space-between;
+        color: $white-color;
+        align-items: center;
+        background-color: $secondary-color;
+        padding: 0px 5px;
+        height: 30px;
+        .title {
+          p {
+            margin-bottom: 0px;
+            font-size: 14px;
+          }
+        }
+
+        .icn {
+          display: flex;
+          align-items: center;
+          position: relative;
+
+          span {
+            cursor: pointer;
+
+            svg {
+              font-size: 22px;
+              padding: 3px;
+
+              &:hover {
+                background-color: $main-color;
+                border-radius: 50px;
+              }
+            }
+          }
+          .popupDiv {
+            position: absolute;
+            left: 60px;
+            top: -3px;
+            z-index: 1;
+          }
+        }
+      }
+
+      .list-sec {
+        .nav-list {
+          list-style: none;
+          padding: 10px 0px;
+          margin-bottom: 0px;
+          color: $white;
+
+          li {
+            text-decoration: none;
+            color: $white-color;
+            font-size: 14px;
+            width: 100%;
+            display: flex;
+            margin-bottom: 0px;
+            padding-left: 10px;
+            height: 24px;
+            align-items: center;
+            cursor: pointer;
+
+            &:hover {
+              background-color: $active-color;
+            }
+
+            &.active_link {
+              // Style for the active link
+              background-color: $active-color;
+              font-weight: bold; // Example styling for active link
+            }
+          }
+        }
+      }
+      .orders-sec {
+        .orders-list {
+          .MuiTree-label2 {
+            background-color: #3366ff;
+          }
+          .MuiBox-root.css-hytcpw {
+            .hover_box {
+              .mouseEvnt {
+                text-decoration: none;
+                color: $white-color;
+                font-size: 14px;
+                width: 100%;
+                display: flex;
+                margin-bottom: 0px;
+                height: 36px;
+                align-items: center;
+
+                .eye_option_flex {
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  width: 100%;
+                  .icon-wrapper {
+                    position: relative;
+                  }
+                }
+                &:hover {
+                  background-color: $active-color;
+                }
+
+                &.active-link {
+                  // Style for the active link
+                  background-color: $active-color;
+                  font-weight: bold; // Example styling for active link
+                }
+
+                img {
+                  padding: 10px;
+                }
+              }
+            }
+            color: white;
+            max-width: 334px;
+            .css-muqfoy-MuiTreeItem-root {
+              .MuiTreeItem-group {
+                margin-left: 15px;
+                padding-left: 0px;
+                border-left: 1px dashed #f8f9fa;
+                /* color: white; */
+                // :global {
+                //   .css-1bcfi89-MuiTreeItem-content:hover {
+                //     background-color: rgb(179 33 33) !important;
+
+                //     // &.active-link {
+                //     //   // Style for the active link
+                //     //   background-color: $active-color;
+                //     //   font-weight: bold; // Example styling for active link
+                //     // }
+                //   }
+                // }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .bits_title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 1px 0px;
+    justify-content: space-between;
+    .bits_title2 {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .hoverIcons {
+      display: none;
+    }
+  }
+}
+
+.css-1bcfi89-MuiTreeItem-content.Mui-selected:hover {
+  .hoverIcons {
+    display: flex;
+    gap: 2px;
+  }
+  background: #36f !important;
+}
+.css-1bcfi89-MuiTreeItem-content:hover {
+  background: #36f !important;
+  .hoverIcons {
+    display: flex;
+    gap: 2px;
+  }
+}

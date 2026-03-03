@@ -1,0 +1,196 @@
+.main-scroll{
+    height: 300px;
+    overflow-y: scroll;
+
+    .scrollable-comp{
+
+
+        .style-bar{
+
+            @include accordion-setting;
+            margin-top: 5px
+        }
+        .layout-bar{
+
+            margin-top: 0px;
+
+            .main-layout{
+                color: $white-color;
+                .top-sec{
+                    display: flex;
+                    .left-sec{
+                        display: flex;
+                        flex-basis: 60%;
+                        gap: 8px;
+                        .dir:hover{
+                            background-color: $active-color;
+                            width: 98px;
+                            height: 32px;
+                            border-radius: 3px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                        }
+
+                        .img-main{
+                            display: flex;
+                            align-items: center;
+                            
+                            span{
+
+                                background-color: $secondary-color;
+                                padding: 3px 5px;
+                                cursor: pointer;
+                                
+                                svg{
+                                }
+
+                                .btm{
+                                    transform: rotate(270deg)
+                                }
+
+                                .rgt{
+                                    transform: rotate(180deg)
+                                }
+
+                                &:first-child{
+
+                                    border-radius: 3px 0 0 3px;
+                                }
+
+                                &:last-child{
+                                    border-radius: 0 3px 3px 0;
+                                    background-color: #202634;
+                                }
+                            }
+                        }
+               
+
+                    }
+
+                    .right-sec{
+
+                        @include switch-setting;
+                        display: flex;
+                        flex-basis: 40%;
+                        align-items: center;
+                        justify-content: flex-end;
+                        gap: 5px;
+                    }
+                }
+
+                .align-sec{
+                    display: flex;
+                    align-items: center;
+                    margin-top: 10px;
+                    .lt-sec{
+                        flex-basis: 25%;
+                        p{
+                            margin-bottom: 0px;
+                        }
+                    }
+
+                    .rt-sec{
+                        display: flex;
+                        gap: 2px;
+                        flex-basis: 75%;
+                        justify-content: space-between;
+                        span{
+                            svg{
+                                background-color: $secondary-color;
+                                padding: 4px;
+                                font-size: 28px;
+                                width: 44px;
+                                border: 1px solid $border-color-select;
+                                cursor: pointer;
+
+                                &:hover{
+                                    background-color: $main-color;
+                                }
+
+                            }
+
+                            .brd{
+                                border-radius: 3px 0 0 3px;
+                                background-color: $main-color;
+                            }
+
+                            .brd1{
+                                border-radius: 0 3px 3px 0;
+                            }
+
+                            .btm{
+
+                                transform: rotate(180deg);
+                            }
+                        }
+                    }
+                }
+
+                .justify-sec{
+                    margin-top: 5px !important;
+
+                    .brd2{
+                        background-color: $main-color !important;
+                    }
+
+                    .brd{
+                        background-color: $secondary-color !important;
+
+                        &:hover{
+                            background-color: $main-color !important;
+                        }
+                    }
+                }
+            }
+
+            .selected-item-sec{
+
+                border-top: 1px solid $border-color-select !important;
+                margin-top: 10px;
+                padding-top: 10px;
+
+                p{
+                   
+                    margin-bottom: 0px;
+                }
+              
+            }
+        }
+
+
+    }
+}
+
+.MuiBox-root.css-8atqhb{
+
+
+    .css-1kt0o6l{
+
+    }
+}
+
+.css-19kzrtu{
+
+    padding: 0px 0px !important;
+}
+
+.css-1aquho2-MuiTabs-indicator {
+
+    background-color: transparent !important;
+}
+
+.css-1t4lqmc-MuiButtonBase-root-MuiTab-root.Mui-selected {
+    color: #fff !important;
+    background: #283249;
+}
+
+.main-right .inner .setting-bar{
+
+    color: transparent !important;
+}
+
+.css-1t4lqmc-MuiButtonBase-root-MuiTab-root {
+
+    color: rgb(255 255 255 / 60%);
+}

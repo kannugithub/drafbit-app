@@ -1,0 +1,79 @@
+.main-header {
+  background-color: $main-color;
+  padding: 5px 10px;
+  color: $white-color;
+  .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .left-profile {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      .profile-main {
+        display: flex;
+        align-items: center;
+        color: $white-color;
+        gap: 5px;
+        .img-sec {
+          img {
+            cursor: pointer;
+            width: 40px;
+            border-radius: 50%;
+          }
+
+          .user_first_letter {
+            background: #009aeb;
+            color: #fffbfb;
+            width: 30px;
+            border-radius: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            padding-top: 2px;
+          }
+        }
+
+        .name-sec {
+          p {
+            margin-bottom: 0;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 2px;
+          }
+        }
+      }
+
+      .tools-sec {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        span {
+          cursor: pointer;
+
+          svg {
+            font-size: 26px;
+            padding: 0px 5px;
+
+            &:hover {
+              background-color: $secondary-color;
+              border-radius: 50px;
+            }
+          }
+        }
+      }
+    }
+
+    .right-weather {
+      img {
+        width: 40px;
+        border-radius: 5px;
+      }
+    }
+  }
+}

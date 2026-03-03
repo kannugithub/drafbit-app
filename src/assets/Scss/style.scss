@@ -1,0 +1,42 @@
+/* The following line can be included in a src/App.scss */
+@import "~bootstrap/scss/bootstrap";
+
+@import "./common.scss"; //common scss file
+@import "./header.scss"; // css for dashboard header
+@import "./DashboardView.scss"; // css for dashboard view
+@import "./LeftSidebar.scss"; // css for dashboard left sidebar
+@import "./RightSidebar.scss"; // css for dashboard left sidebar
+@import "./Testimonials.scss"; // css for landing page testimonials
+@import "./TestimonialSlider.scss";
+@import "./modal.scss";
+@import "./Footer.scss"; // css for landing page footer
+@import "./MoreBiller.scss"; //css for landing page About Section
+@import "./FutureCom.scss"; //css for landing page future Section
+@import "./ScreenCom.scss"; //css for  landing page Screen Section
+@import "./DashboardHeader.scss"; // Dashboard Header
+@import "./BackToTop.scss"; // css for back to top
+@import "./SetPassword.scss"; // css for set password
+@import "./DeletePopup.scss"; //css for dashboard data to delete card
+@import "./Newstartpopup.scss";
+@import "./GetProducts.scss"; // get products css
+@import "./PreviewWrapper.scss"; // css for preview wrapper
+@import "./StylingTabs.scss";
+@import "./Dashboard.scss"; // add project dashboard css
+@import "./ServiceCom.scss"; // homepage service com sec css
+@import "./AccountFuture.scss"; // AccountFuture com sec
+@import "./AppCom.scss"; // homapage banner sec css
+@import "./Topbar.scss"; // main navbar css homepage
+@import "./login.scss"; // login page for page component
+@import "./signUp.scss"; // signUp page for page component
+@import "./Workspace/CanvasDisplay.scss"; // css for canvas screen
+@import "../Scss/Workspace/ImageAssetsModal.scss"; // css for image assets modal
+@import "../Scss/Workspace/dashboardLeftSidePopup.scss"; // css for dashboard left side popup
+@import "./thirdScroll.scss"; // css for Rightbar thirdscroll
+@import "./MainScroll.scss"; // css for Rightbar Mainscroll
+@import "./SecondTab.scss"; // css for Rightbar SecondTab
+@import "./FourthTab.scss"; // css for rightbar FourthTab
+@import "./Workspace/ViewComponentPopup.scss";
+@import "./Workspace/DeleteConfirmationPopup.scss"; // css for Delete confirmation popup
+@import "./Workspace/InsideViewComponentPopup.scss"; //css for inside popup
+@import "./Workspace/EditableText.scss"; //css for editable text
+@import "./Loader.scss"; //  css for loader

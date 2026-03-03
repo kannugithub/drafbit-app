@@ -1,0 +1,68 @@
+.delete_popup {
+  background: $lightblue-bg !important;
+  border-radius: 10px !important;
+  padding: 30px !important;
+
+  h5 {
+    color: #fff;
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-align: center;
+  }
+  p {
+    color: #fff;
+    font-family: "Inter";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+  }
+  .img_contain {
+    text-align: center;
+    width: 100%;
+    img {
+      max-width: 100%;
+    }
+  }
+  .bt_flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 30px;
+
+    .delete-btn {
+      background: $red-bg;
+      color: #fff;
+      font-family: "Inter";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      padding: 10px 40px;
+      border: none;
+    }
+    .cancel-btn {
+      padding: 10px 40px;
+      background: black;
+      color: #fff;
+      font-family: "Inter";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      border: none;
+    }
+  }
+}
+
+.delete_popup {
+  svg {
+    fill: #fff;
+    width: 20px;
+  }
+}

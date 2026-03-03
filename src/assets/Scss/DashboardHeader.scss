@@ -1,0 +1,31 @@
+.main-dash-header {
+  background-color: $main-color;
+  padding: 20px 0;
+  .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .left-sec {
+      img {
+        width: 70%;
+      }
+    }
+
+    .right-sec {
+      .logout-btn {
+        text-decoration: none;
+        background-color: $active-color;
+        color: $white-color;
+        padding: 8px 14px;
+        border-radius: 3px;
+        font-size: 14px;
+
+        &:hover{
+          background-color: #204ed7;
+          transition: .2s;
+        }
+      }
+    }
+  }
+}
